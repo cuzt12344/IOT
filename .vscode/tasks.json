@@ -1,0 +1,60 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build IOT",
+            "type": "shell",
+            "command": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\MSBuild.exe",
+            "args": [
+                "IOT.csproj",
+                "-p:Configuration=Debug",
+                "-p:Platform=x64"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": "$msCompile",
+            "detail": "编译 IOT 项目 (x64)"
+        },
+        {
+            "label": "Build & Run IOT",
+            "type": "shell",
+            "command": "${workspaceFolder}\\build_and_run.bat",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": "test",
+            "problemMatcher": "$msCompile",
+            "detail": "编译并运行 IOT 程序"
+        },
+        {
+            "label": "Run IOT",
+            "type": "shell",
+            "command": "bin\\x64\\Debug\\IOT.exe",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": "test",
+            "detail": "直接运行 IOT 程序（已编译）"
+        },
+        {
+            "label": "Clean IOT",
+            "type": "shell",
+            "command": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\MSBuild.exe",
+            "args": [
+                "IOT.csproj",
+                "-t:Clean",
+                "-p:Platform=x64"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": "build",
+            "detail": "清理 IOT 项目"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "调试 IOT",
+            "type": "clr",
+            "request": "launch",
+            "preLaunchTask": "Build IOT",
+            "program": "${workspaceFolder}/bin/x64/Debug/IOT.exe",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "运行 IOT (不调试)",
+            "type": "shell",
+            "request": "launch",
+            "command": "${workspaceFolder}/bin/x64/Debug/IOT.exe",
+            "args": [],
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
